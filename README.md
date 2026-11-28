@@ -34,9 +34,9 @@ npm run build
 
 The repository deploys automatically to GitHub Pages whenever a commit is pushed to `main`. The production site is available at:
 
-<https://kiyotakakirito.github.io/BunnyWedsRaja/>
+<https://bunnywedsraja.in/>
 
-The Vite base path is configured for this repository, and the GitHub Actions workflow builds and publishes the `dist` folder.
+The GitHub Actions workflow builds and publishes the `dist` folder. Vite uses the domain root as its base path so images and music resolve correctly on the custom domain.
 
 ## 📁 Project Structure
 
