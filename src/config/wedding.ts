@@ -3,6 +3,8 @@
 // Edit this file to customize for any wedding
 // ============================================
 
+import { publicAsset } from '../utils/publicAsset';
+
 export const weddingConfig = {
   // ---- COUPLE ----
   groom: {
@@ -102,11 +104,11 @@ export const weddingConfig = {
 
   // ---- PHOTOS ----
   photos: [
-    { src: '/couple-01.jpg', alt: 'Romantic silhouette at sunset', caption: 'Forever begins now' },
-    { src: '/couple-02.jpg', alt: 'Couple by the riverside', caption: 'Our love story' },
-    { src: '/couple-03.jpg', alt: 'Wedding ceremony portrait', caption: 'Two hearts, one soul' },
-    { src: '/couple-04.jpg', alt: 'Wedding attire portrait', caption: 'Together, always' },
-    { src: '/couple-05.jpg', alt: 'Joyful couple portrait', caption: 'Our journey begins' },
+    { src: publicAsset('couple-01.jpg'), alt: 'Romantic silhouette at sunset', caption: 'Forever begins now' },
+    { src: publicAsset('couple-02.jpg'), alt: 'Couple by the riverside', caption: 'Our love story' },
+    { src: publicAsset('couple-03.jpg'), alt: 'Wedding ceremony portrait', caption: 'Two hearts, one soul' },
+    { src: publicAsset('couple-04.jpg'), alt: 'Wedding attire portrait', caption: 'Together, always' },
+    { src: publicAsset('couple-05.jpg'), alt: 'Joyful couple portrait', caption: 'Our journey begins' },
   ],
 
   // ---- BLESSING SUGGESTIONS ----

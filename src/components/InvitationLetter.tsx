@@ -2,6 +2,7 @@ import React from 'react';
 import { weddingConfig } from '../config/wedding';
 import { GoldDivider } from './Decorative';
 import { MagicalAccents } from './MagicalAccents';
+import { publicAsset } from '../utils/publicAsset';
 
 export const InvitationLetter: React.FC = () => {
   return (
@@ -22,7 +23,7 @@ export const InvitationLetter: React.FC = () => {
         <span className="invitation-floral-corner invitation-floral-corner-bl" aria-hidden="true">❧</span>
         <span className="invitation-floral-corner invitation-floral-corner-br" aria-hidden="true">❧</span>
         <div className="invitation-watermark" aria-hidden="true">
-          <img src="/sri-pydithalli-ammavari.jpg" alt="" />
+          <img src={publicAsset('sri-pydithalli-ammavari.jpg')} alt="" />
         </div>
 
         <div className="relative z-10">

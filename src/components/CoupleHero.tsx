@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { weddingConfig } from '../config/wedding';
 import { FloralhBorder, MandalaSvg } from './Decorative';
 import { MagicalAccents } from './MagicalAccents';
+import { publicAsset } from '../utils/publicAsset';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -99,7 +100,7 @@ export const CoupleHero: React.FC = () => {
               <div className="couple-photo-window relative w-full h-full overflow-hidden">
                 <div className="absolute inset-0 z-20 pointer-events-none couple-photo-inner-border" />
                 <img
-                  src="/couple-03.jpg"
+                  src={publicAsset('couple-03.jpg')}
                   alt={`${weddingConfig.bride.firstName} and ${weddingConfig.groom.firstName}`}
                   className="couple-arch-image w-full h-full object-cover object-top"
                   loading="eager"

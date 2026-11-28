@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Volume2, VolumeX } from 'lucide-react';
+import { publicAsset } from '../utils/publicAsset';
 
 export interface WeddingMusicControls {
   playing: boolean;
@@ -15,7 +16,7 @@ export const useWeddingMusic = (): WeddingMusicControls => {
 
   const getAudio = useCallback(() => {
     if (!audioRef.current) {
-      const audio = new Audio('/music/first-sight-background-score.mp3');
+      const audio = new Audio(publicAsset('music/first-sight-background-score.mp3'));
       audio.loop = true;
       audio.volume = 0.3;
       audio.preload = 'auto';
