@@ -85,7 +85,6 @@ export const InvitationLetter: React.FC = () => {
           <p className="invitation-host font-serif">
             Smt. &amp; Sri Dasaradhi (Bannu), Bhanupriya &amp; Family
           </p>
-          <p className="invitation-signoff-role">A.G.M. · HR &amp; Admin</p>
         </div>
         </div>
       </div>
